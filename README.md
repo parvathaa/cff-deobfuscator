@@ -3,9 +3,6 @@
 Recovers the original control flow of programs hidden by **control-flow
 flattening (CFF)**, a technique used to slow down reverse engineering.
 
-Built for my MSc Cybersecurity dissertation at the University of Manchester,
-and now maintained as an open project.
-
 ## The problem
 
 Flattening breaks a function into pieces and sends every piece through one
